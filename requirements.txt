@@ -1,0 +1,10 @@
+torch>=2.0
+numpy
+scipy
+pandas
+matplotlib
+pytest
+# optional, only for solve_ortools.py
+# ortools
+# optional, for solve_gurobi.py and evaluate.py --benchmark
+# gurobipy

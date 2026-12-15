@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs
+runs/
+logs/
+wandb/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# Temporary files
+.ipynb_checkpoints/
+.DS_Store
